@@ -123,3 +123,130 @@ body{background:#f5f0e7;color:#23372c}
  .drawer{padding:20px}
 }
 @media(max-width:360px){.products{gap:8px}.productbody{padding:9px}.product h3{font-size:13px}.product footer b{font-size:11px}}
+
+
+/* Shāhöud öğlu — editorial mobile menu refresh
+   Inspired by the supplied burger landing-page reference.
+   Brand palette intentionally preserved: forest green, warm ivory, bronze. */
+:root{
+  --sh-forest:#174b35;
+  --sh-forest-deep:#103b29;
+  --sh-ivory:#f5f0e7;
+  --sh-paper:#fbf8f1;
+  --sh-bronze:#d7b78d;
+  --sh-ink:#23372c;
+}
+body{background:var(--sh-ivory)}
+.sitehead{
+  height:68px;padding-inline:clamp(16px,5vw,64px);
+  background:rgba(251,248,241,.96);backdrop-filter:blur(14px);
+  border-bottom:1px solid rgba(23,75,53,.12)
+}
+.sitehead .brand{font-size:20px;letter-spacing:-.4px}
+.sitehead .seal{width:38px;height:38px;background:var(--sh-ivory);border-color:var(--sh-bronze)}
+.headactions{align-items:center}
+.lang{border:0;background:#eee8dc;padding:9px 13px;font-weight:700}
+.cartbutton{border-radius:4px;background:var(--sh-forest);padding:10px 14px;box-shadow:0 6px 16px #174b3520}
+.hero{
+  min-height:clamp(440px,58vw,650px);position:relative;isolation:isolate;
+  background-position:center 55%;padding:clamp(34px,7vw,100px) clamp(24px,9vw,130px);
+  overflow:hidden
+}
+.hero:before{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:linear-gradient(90deg,rgba(8,35,23,.88) 0%,rgba(8,35,23,.56) 52%,rgba(8,35,23,.12) 100%)
+}
+.herotext{max-width:680px;position:relative}
+.herotext small{display:inline-flex;align-items:center;gap:12px;color:#e5cfb0;letter-spacing:3.5px}
+.herotext small:before{content:"";width:34px;height:1px;background:var(--sh-bronze)}
+.herotext h1{
+  max-width:760px;margin:18px 0 12px;color:#fff;
+  font-size:clamp(46px,8.3vw,100px);line-height:1.04;letter-spacing:-2px;
+  text-wrap:balance;text-shadow:0 5px 30px #0003
+}
+.herotext p{max-width:470px;color:#f5f0e7;font-size:clamp(16px,2vw,21px);line-height:1.9}
+.heroBtn{
+  margin-top:22px;padding:14px 26px;border-radius:3px;
+  background:var(--sh-bronze);color:var(--sh-forest-deep);
+  box-shadow:0 10px 25px #0002;transition:transform .2s,background .2s
+}
+.heroBtn:hover{transform:translateY(-2px);background:#e5cba7}
+.menumain{max-width:1320px;padding:clamp(42px,6vw,82px) clamp(16px,4vw,48px)}
+.intro{max-width:650px;margin:0 auto 30px}
+.intro small{letter-spacing:4px;color:#98724d}
+.intro h2{font-size:clamp(30px,4vw,46px);letter-spacing:-.8px}
+.intro p{font-size:15px;line-height:1.9}
+.tools{margin:28px 0 32px}
+.search{max-width:520px;border-radius:4px;background:var(--sh-paper);border-color:#e4dac9;padding:12px 17px;box-shadow:0 5px 18px #3b4b3510}
+.search input{font-size:14px}
+.chips{gap:8px}
+.chips button{border:1px solid #e2d9ca;background:#eee8dc;color:var(--sh-forest);border-radius:3px;padding:9px 17px;font-size:13px;font-weight:700;transition:all .2s}
+.chips button.on{background:var(--sh-forest);border-color:var(--sh-forest);color:#fff;box-shadow:0 5px 14px #174b3520}
+.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,2.2vw,26px)}
+.product{
+  border-radius:5px;background:var(--sh-paper);border:1px solid #e8dfd1;
+  box-shadow:0 8px 26px rgba(34,54,39,.075);transition:transform .25s,box-shadow .25s
+}
+.product:hover{transform:translateY(-4px);box-shadow:0 16px 34px rgba(34,54,39,.13)}
+.photo{height:clamp(150px,23vw,290px);background:#e9e1d3}
+.photo img{transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.product:hover .photo img{transform:scale(1.055)}
+.productbody{padding:clamp(12px,1.8vw,22px)}
+.product h3{font-size:clamp(16px,1.7vw,22px);line-height:1.45}
+.product p{font-size:13px;line-height:1.8;min-height:44px}
+.product footer{padding-top:12px;border-top:1px solid #e9e0d3;color:#8f6843;gap:8px}
+.product footer b{font:700 clamp(12px,1.3vw,16px) 'Cairo',sans-serif;white-space:nowrap}
+.product footer button{width:38px;height:38px;flex:0 0 38px;border-radius:3px;background:var(--sh-forest);box-shadow:0 5px 12px #174b3525}
+.product footer button:hover{background:#236747}
+.tablehint{border:1px solid #c9d7c6;background:#e8eee4;color:var(--sh-forest);border-radius:3px}
+.sitefooter{background:var(--sh-forest-deep);padding:42px clamp(22px,8vw,110px)}
+.sitefooter .brand{color:#fff}
+.sitefooter .seal{background:#f5f0e7;color:var(--sh-forest)}
+.sitefooter p{line-height:1.8}
+.poweredby{background:#0d3323;border-color:#ffffff20}
+.drawer{background:var(--sh-paper)}
+.drawer header h2,.total{color:var(--sh-forest)}
+.drawer .primary{border-radius:3px}
+.toast{border-radius:3px}
+@media(max-width:650px){
+  .sitehead{height:62px;padding:0 14px}
+  .sitehead .brand{font-size:16px;gap:8px}
+  .sitehead .seal{width:34px;height:34px;font-size:20px}
+  .headactions{gap:7px}
+  .lang,.cartbutton{padding:8px 10px;font-size:12px}
+  .hero{min-height:440px;padding:48px 23px 42px;background-position:58% center}
+  .hero:before{background:linear-gradient(180deg,rgba(8,35,23,.48),rgba(8,35,23,.88) 68%,rgba(8,35,23,.94))}
+  .herotext{max-width:100%;align-self:flex-end;margin-top:auto}
+  .herotext small{font-size:10px;letter-spacing:2.5px}
+  .herotext h1{font-size:clamp(43px,12vw,66px);line-height:1.12;letter-spacing:-1.3px;margin:14px 0 8px}
+  .herotext p{font-size:15px;line-height:1.8;margin:8px 0}
+  .heroBtn{padding:12px 21px;font-size:13px;margin-top:14px}
+  .menumain{padding:42px 14px 52px}
+  .intro{margin-bottom:24px}
+  .intro h2{font-size:30px}
+  .intro p{font-size:13px}
+  .tools{margin:22px 0 24px}
+  .search{margin-bottom:15px;padding:10px 13px}
+  .chips{justify-content:flex-start;flex-wrap:nowrap;overflow-x:auto;padding:2px 1px 9px;scrollbar-width:none}
+  .chips::-webkit-scrollbar{display:none}
+  .chips button{white-space:nowrap;flex:0 0 auto;padding:8px 14px}
+  .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+  .photo{height:auto;aspect-ratio:1/1}
+  .productbody{padding:11px 10px 12px}
+  .product h3{font-size:14px;line-height:1.5}
+  .product p{font-size:11px;line-height:1.65;min-height:36px;margin:5px 0 12px}
+  .product footer{padding-top:9px}
+  .product footer b{font-size:11px}
+  .product footer button{width:32px;height:32px;flex-basis:32px}
+  .product footer button svg{width:16px}
+  .sitefooter{padding:32px 22px}
+  .sitefooter>small{display:block;margin-top:24px}
+  .drawer{padding:20px}
+}
+@media(max-width:360px){
+  .products{gap:8px}
+  .productbody{padding:9px}
+  .product h3{font-size:13px}
+  .product footer b{font-size:10px}
+  .product footer button{width:29px;height:29px;flex-basis:29px}
+}
