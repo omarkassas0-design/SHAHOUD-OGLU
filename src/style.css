@@ -620,3 +620,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .product:focus-within{outline:2px solid #bd9564;outline-offset:3px}
 @media(min-width:1200px){.products{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.productbody{padding:24px 25px 22px}}
 @media(max-width:600px){.chips{gap:8px}.chips button{min-height:42px;padding-inline:17px}.no-categories{padding:14px 10px}}
+
+/* Ensure the NOVEX attribution remains visible and the original logo has room to render. */
+.poweredby{min-height:76px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:nowrap}.poweredby img{display:block!important;width:168px!important;height:52px!important;max-width:42vw;object-fit:contain;opacity:1!important;visibility:visible!important}.poweredby .novex-wordmark{display:none;align-items:baseline;gap:7px;color:#fff;font:800 22px Outfit,Arial,sans-serif;letter-spacing:1.5px}.poweredby .novex-wordmark i{font:600 10px Outfit,Arial,sans-serif;letter-spacing:3px;color:#c9d8cd}@media(max-width:560px){.poweredby img{width:142px!important;height:44px!important}.poweredby .novex-wordmark{font-size:18px}}
