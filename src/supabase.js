@@ -1,1 +1,0 @@
-import {createClient} from '@supabase/supabase-js';const u=import.meta.env.VITE_SUPABASE_URL||'https://example.supabase.co';const k=import.meta.env.VITE_SUPABASE_ANON_KEY||'placeholder';export const configured=!!import.meta.env.VITE_SUPABASE_URL&&!!import.meta.env.VITE_SUPABASE_ANON_KEY;export const db=createClient(u,k);
