@@ -610,3 +610,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
  .drawer header{top:-18px}
 }
 @media(max-width:380px){.products{grid-template-columns:1fr}.photo{aspect-ratio:1.2/1}.admin aside button{font-size:11px;padding:7px}.table-card-actions{grid-template-columns:1fr}}
+
+
+/* Custom-category menu: no global All tab */
+.no-categories{margin:12px auto 0;text-align:center;color:#788176;font-size:13px}
+.chips button{transition:transform .22s ease,background .22s ease,border-color .22s ease,box-shadow .22s ease}
+.chips button.on{box-shadow:0 8px 22px rgba(23,75,53,.18)}
+.product{isolation:isolate}
+.product:focus-within{outline:2px solid #bd9564;outline-offset:3px}
+@media(min-width:1200px){.products{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.productbody{padding:24px 25px 22px}}
+@media(max-width:600px){.chips{gap:8px}.chips button{min-height:42px;padding-inline:17px}.no-categories{padding:14px 10px}}
