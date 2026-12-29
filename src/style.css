@@ -490,3 +490,123 @@ button,a{-webkit-tap-highlight-color:transparent}
  .product footer b{font-size:9px}
  .product footer button{width:29px;height:29px;flex-basis:29px}
 }
+
+
+/* V3 — usability-first refinement for customers and restaurant staff */
+:root{--v3-ink:#20372a;--v3-green:#174b35;--v3-cream:#f7f3eb;--v3-line:#e8e1d6;--v3-muted:#788177}
+button,a,input,textarea,select{ -webkit-tap-highlight-color:transparent}
+button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #c69a68;outline-offset:3px}
+.sitehead{min-height:72px}
+.sitehead .brand{white-space:nowrap}
+.headactions{align-items:center}
+.cartbutton{min-width:88px;justify-content:center}
+.hero{scroll-margin-top:90px}
+.heroBtn{font-size:15px;min-height:46px;display:inline-flex;align-items:center;justify-content:center}
+.menumain{scroll-margin-top:84px}
+.tools{position:relative}
+.search{position:relative}
+.search input{min-height:30px;font-size:15px}
+.chips{justify-content:flex-start;padding:5px 2px 12px;scroll-snap-type:x proximity}
+.chips button{scroll-snap-align:start;min-height:42px}
+.product{display:flex;flex-direction:column;min-width:0}
+.productbody{display:flex;flex:1;flex-direction:column;justify-content:space-between;gap:12px}
+.product footer{margin-top:auto}
+.product footer button{min-width:44px;min-height:44px}
+.product footer button:active,.primary:active,.cartbutton:active{transform:scale(.97)}
+.tablehint{display:flex;align-items:center;gap:8px}
+.drawer{box-shadow:-20px 0 60px rgba(0,0,0,.16)}
+.drawer header{position:sticky;top:-25px;z-index:2;background:#f8f4ec;padding:12px 0;border-bottom:1px solid var(--v3-line)}
+.drawer label{font-weight:700;color:var(--v3-ink)}
+.drawer input,.drawer textarea{min-height:46px}
+.drawer .full{min-height:50px;font-size:16px}
+.drawer>small{display:block;line-height:1.7;color:var(--v3-muted);text-align:center}
+.admin{grid-template-columns:245px minmax(0,1fr);background:#f4f2ec}
+.admin aside{position:sticky;top:0;height:100vh;overflow:auto;padding:24px 14px}
+.admin aside button{min-height:48px;font-weight:600;transition:background .18s,color .18s}
+.admin aside button.selected{background:#ffffff20;color:#fff;box-shadow:inset 3px 0 #d7b78d}
+.adminmain{max-width:1600px;width:100%;margin:0 auto;padding:clamp(20px,3vw,42px)}
+.adminmain>header{position:sticky;top:0;z-index:4;margin:-10px -10px 25px;padding:14px 10px;background:rgba(244,242,236,.94);backdrop-filter:blur(12px);border-bottom:1px solid #e7e1d7}
+.adminmain>header h1{font-size:clamp(24px,2.5vw,32px)}
+.adminmain>header .outline{white-space:nowrap}
+.stats{gap:14px}
+.stats article,.panel{border-radius:14px;box-shadow:0 5px 22px rgba(35,55,44,.045)}
+.stats article{min-height:116px;justify-content:center}
+.stats article span{color:var(--v3-muted);font-size:13px}
+.panel{padding:clamp(18px,2.5vw,28px)}
+.panel h2{font-size:20px}
+.fields{gap:8px 20px}
+.fields label{font-weight:700;color:#415346}
+.fields input,.fields select{min-height:46px;border-radius:9px;border-color:#e2dbcf}
+.fields input:focus,.fields select:focus{border-color:#9aaf9b;box-shadow:0 0 0 3px #174b3512}
+.primary,.outline{min-height:42px;justify-content:center}
+.primary{border-radius:9px;padding:11px 18px}
+.outline{border-radius:9px;background:#fffdf9}
+.line{flex-wrap:wrap;gap:10px;padding:14px 0}
+.line b{min-width:120px}
+.line span{margin-inline-start:auto}
+.line button{min-height:38px}
+.qrcard{border-radius:14px;background:#fffdf9}
+.qrcard button{width:100%;min-height:40px;justify-content:center}
+.table-card{border-radius:14px}
+.expand-order{min-height:44px}
+.table-card-actions button{min-height:44px}
+.order{gap:16px;padding:16px 0}
+.order select{min-height:42px;max-width:170px}
+.toast{box-shadow:0 12px 34px #0003;min-height:46px}
+.admin-load-error{position:sticky;top:72px;z-index:5}
+@media(max-width:900px){
+ .admin{display:flex;flex-direction:column}
+ .admin aside{position:sticky;top:0;z-index:8;height:auto;overflow-x:auto;display:flex;flex-direction:row;align-items:center;gap:7px;padding:9px 12px;box-shadow:0 5px 18px #102d1d22}
+ .admin aside .brand{flex:0 0 auto;padding:0 8px 0 0}
+ .admin aside .brand .seal{width:34px;height:34px;font-size:19px}
+ .admin aside button{flex:0 0 auto;min-height:42px;padding:9px 12px;white-space:nowrap;font-size:13px}
+ .admin aside .logout{margin:0 0 0 auto}
+ .adminmain{padding:18px}
+ .adminmain>header{top:60px}
+}
+@media(max-width:600px){
+ .sitehead{height:66px;padding:0 13px}
+ .sitehead .brand{font-size:16px;gap:7px}
+ .sitehead .seal{width:34px;height:34px;font-size:20px}
+ .lang,.cartbutton{min-height:40px;padding:8px 11px;font-size:13px}
+ .hero{width:calc(100% - 24px);min-height:340px;margin-top:12px;border-radius:18px;padding:26px 22px}
+ .hero:before{background:linear-gradient(90deg,rgba(8,35,23,.88),rgba(8,35,23,.38))}
+ .menumain{padding:42px 14px 55px}
+ .intro{margin-bottom:22px}
+ .intro h2{font-size:30px}
+ .products{grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}
+ .photo{aspect-ratio:1/1;height:auto}
+ .product{border-radius:12px}
+ .productbody{padding:11px;gap:8px}
+ .product h3{font-size:15px}
+ .product p{font-size:11px;line-height:1.55;min-height:34px;margin:4px 0 8px}
+ .product footer{align-items:center}
+ .product footer b{font-size:13px;white-space:normal}
+ .product footer button{width:40px;height:40px;min-width:40px;min-height:40px}
+ .admin aside{gap:5px}
+ .admin aside .brand b{display:none}
+ .admin aside button{padding:8px 10px;font-size:12px;gap:6px}
+ .admin aside button svg{width:16px;height:16px}
+ .adminmain{padding:14px}
+ .adminmain>header{top:58px;align-items:center;flex-wrap:wrap}
+ .adminmain>header h1{font-size:21px}
+ .adminmain>header .outline{font-size:12px;padding:8px 10px}
+ .stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+ .stats article{min-height:96px;padding:14px}
+ .stats article strong{font-size:24px}
+ .panel{padding:15px;border-radius:12px}
+ .fields{grid-template-columns:1fr;gap:0}
+ .line{align-items:flex-start}
+ .line b{width:100%}
+ .line span{margin-inline-start:0}
+ .line button{flex:1}
+ .qrcard{min-width:0}
+ .order{align-items:stretch;flex-direction:column}
+ .order select{max-width:none;width:100%}
+ .table-card-actions{grid-template-columns:1fr 1fr}
+ .table-card-actions button{font-size:11px;padding:9px 5px}
+ .history-entry summary{gap:7px}
+ .drawer{padding:18px}
+ .drawer header{top:-18px}
+}
+@media(max-width:380px){.products{grid-template-columns:1fr}.photo{aspect-ratio:1.2/1}.admin aside button{font-size:11px;padding:7px}.table-card-actions{grid-template-columns:1fr}}
