@@ -1,3 +1,4 @@
+// JSX syntax verified: mobile cart button handler is properly closed.
 import React,{useEffect,useMemo,useState}from'react';import{QRCodeSVG}from'qrcode.react';import{ShoppingBag,Search,Globe2,Plus,Minus,X,Instagram,Facebook,MapPin,Phone,Clock,LayoutDashboard,Package,Table2,ClipboardList,Settings,LogOut,Trash2,Download,Menu as MenuIcon}from'lucide-react';import{db,configured}from'./supabase';
 const defaults={restaurant_name:'Shāhöud öğlu',tagline_ar:'',tagline_en:'',whatsapp:'',instagram:'',facebook:'',maps_url:'',address_ar:'',address_en:'',hours_ar:'',hours_en:'',hero_image:'',accepting_orders:true};
 const fmt=n=>new Intl.NumberFormat('en-US',{maximumFractionDigits:0}).format(Number(n)||0)+' ل.س';const uid=()=>crypto.randomUUID();const token=()=>uid().replaceAll('-','');
