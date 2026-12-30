@@ -663,3 +663,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
   .admin .panel:has(.product-form-actions) .fields label:nth-child(3),.admin .panel:has(.product-form-actions) .fields label:nth-child(4){grid-column:auto}
   .mobile-cartbar{width:min(230px,100%);margin-right:auto;margin-left:0}
 }
+
+/* Powered by must read left-to-right: label first, original transparent NOVEX mark on its right. */
+.poweredby{direction:ltr!important;justify-content:center!important;gap:14px!important}.poweredby>span:first-child{order:0!important}.poweredby>img{order:1!important;width:168px!important;height:52px!important;object-fit:contain!important;background:transparent!important;display:block!important}.poweredby .novex-wordmark{display:none!important}
