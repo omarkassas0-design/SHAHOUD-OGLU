@@ -1,4 +1,4 @@
-# Shāhöud öğlu — Restaurant Menu & QR Ordering
+# ورد (Ward) — Restaurant Menu & QR Ordering
 
 A bilingual Arabic/English restaurant website and admin dashboard.
 
