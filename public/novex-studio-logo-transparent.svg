@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 280" role="img" aria-labelledby="title">
-<title id="title">NOVEX Studio</title>
-<defs><linearGradient id="novexBlue" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#08b8e8"/><stop offset=".48" stop-color="#087de8"/><stop offset="1" stop-color="#1450d5"/></linearGradient></defs>
-<path fill="url(#novexBlue)" d="M8 254 112 58C139 8 207 4 238 52l73 112 43-82c26-50 91-55 124-7l19 28-68 126c-27 49-93 54-125 6l-74-111-44 83c-25 47-55 47-105 47H8Zm160-1 35-1-35 1Zm83-139 75 113c10 15 31 16 40-1l22-42-75-113c-11-16-31-16-41 1l-21 42Z"/>
-<text x="400" y="168" fill="#071d49" font-family="Arial,Helvetica,sans-serif" font-size="160" font-weight="800" letter-spacing="-7">NOVEX</text>
-<text x="406" y="254" fill="#0875df" font-family="Arial,Helvetica,sans-serif" font-size="65" font-weight="600" letter-spacing="43">STUDIO</text>
-</svg>
