@@ -74,7 +74,6 @@ body{background:#f6f1e8;color:#26372b}
 .sitefooter p{line-height:1.7}
 .social a{width:38px;height:38px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.2);border-radius:50%;transition:background .2s}
 .social a:hover{background:rgba(255,255,255,.12)}
-.poweredby{background:#1b3024;border-top-color:rgba(255,255,255,.15)}
 .drawer{background:#faf6ee;box-shadow:-14px 0 40px rgba(0,0,0,.12)}
 .drawer header{padding-bottom:14px;border-bottom:1px solid #e8dfd1}
 .drawer header h2{color:#294635}
@@ -201,7 +200,6 @@ body{background:var(--sh-ivory)}
 .sitefooter .brand{color:#fff}
 .sitefooter .seal{background:#f6f1e8;color:var(--sh-forest)}
 .sitefooter p{line-height:1.8}
-.poweredby{background:#14261c;border-color:#ffffff20}
 .drawer{background:var(--sh-paper)}
 .drawer header h2,.total{color:var(--sh-forest)}
 .drawer .primary{border-radius:3px}
@@ -375,8 +373,6 @@ button,a{-webkit-tap-highlight-color:transparent}
 .social a{width:40px;height:40px;border:1px solid #ffffff35;border-radius:50%;display:grid;place-items:center;transition:.2s}
 .social a:hover{background:#b98a5e;color:#143a28;border-color:#b98a5e;transform:translateY(-3px)}
 .sitefooter>small{color:#aab8a9;font-size:12px;align-self:flex-end}
-.poweredby{background:#082417;padding:17px 20px 22px;letter-spacing:2px;font-size:10px;color:#c8d0c6}
-.poweredby img{width:98px;max-height:52px;opacity:.95}
 .overlay{backdrop-filter:blur(5px);background:rgba(4,18,11,.58)}
 .drawer{
   width:min(490px,100%);padding:30px;background:var(--sh-paper);
@@ -619,8 +615,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 @media(min-width:1200px){.products{grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}.productbody{padding:24px 25px 22px}}
 @media(max-width:600px){.chips{gap:8px}.chips button{min-height:42px;padding-inline:17px}.no-categories{padding:14px 10px}}
 
-/* Ensure the NOVEX attribution remains visible and the original logo has room to render. */
-.poweredby{min-height:76px;display:flex;align-items:center;justify-content:center;gap:14px;flex-wrap:nowrap}.poweredby img{display:block!important;width:168px!important;height:52px!important;max-width:42vw;object-fit:contain;opacity:1!important;visibility:visible!important}.poweredby .novex-wordmark{display:none;align-items:baseline;gap:7px;color:#fff;font:800 22px Outfit,Arial,sans-serif;letter-spacing:1.5px}.poweredby .novex-wordmark i{font:600 10px Outfit,Arial,sans-serif;letter-spacing:3px;color:#c9d8cd}@media(max-width:560px){.poweredby img{width:142px!important;height:44px!important}.poweredby .novex-wordmark{font-size:18px}}
 
 
 /* Mobile cart visibility and streamlined product management */
@@ -662,8 +656,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
   .mobile-cartbar{width:min(230px,100%);margin-right:auto;margin-left:0}
 }
 
-/* Powered by must read left-to-right: label first, original transparent NOVEX mark on its right. */
-.poweredby{direction:ltr!important;justify-content:center!important;gap:14px!important}.poweredby>span:first-child{order:0!important}.poweredby>img{order:1!important;width:168px!important;height:52px!important;object-fit:contain!important;background:transparent!important;display:block!important}.poweredby .novex-wordmark{display:none!important}
 
 .auth-link{display:block;width:100%;margin:12px 0 4px;padding:8px;background:transparent;color:#294635;text-decoration:underline;font-size:14px}
 
