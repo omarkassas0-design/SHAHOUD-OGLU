@@ -1,11 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 300" role="img" aria-labelledby="title">
-<title id="title">ورد</title>
-<g fill="none" stroke="#294635" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M210 116 C207 93 207 77 210 58"/>
-  <path d="M207 93 C184 89 169 77 164 58 C184 58 201 70 207 93Z" fill="#294635" stroke="none"/>
-  <path d="M212 82 C234 76 247 61 251 43 C231 46 216 59 212 82Z" fill="#294635" stroke="none"/>
-  <path d="M210 58 C192 50 187 35 196 23 C204 11 219 11 227 23 C236 37 227 51 210 58Z"/>
-  <path d="M199 31 C204 23 216 22 222 31 C227 39 221 47 211 49 C201 47 196 40 199 31Z"/>
-</g>
-<text x="210" y="270" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Cairo, 'Noto Naskh Arabic', Arial, sans-serif" font-size="128" font-weight="800" fill="#294635">ورد</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 360" role="img" aria-labelledby="title"><title id="title">ورد</title><defs><linearGradient id="wood" x2="0" y2="1"><stop stop-color="#98633f"/><stop offset=".48" stop-color="#70452c"/><stop offset="1" stop-color="#4b2d1d"/></linearGradient><filter id="shadow" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3"/></filter></defs><rect x="4" y="4" width="512" height="352" rx="18" fill="url(#wood)"/><rect x="4" y="4" width="512" height="352" rx="18" fill="none" stroke="#c18a5c" stroke-opacity=".45" stroke-width="5"/><g fill="#fffaf4" stroke="#eadfd4" stroke-width="2" stroke-linejoin="round"><path d="M259 146c-8-35-7-60 1-91 18 20 20 48 4 77 25-18 46-37 60-65 3 35-18 66-59 86l-2 37c-17-24-38-33-64-31 16-20 38-25 60-13z"/><path d="M246 115c-28-3-49-18-58-43 30 3 49 17 58 43z"/><path d="M275 105c23-8 39-25 48-49 8 29-8 54-45 68z"/></g><text x="260" y="295" text-anchor="middle" direction="rtl" font-family="Cairo, Noto Naskh Arabic, Arial, sans-serif" font-size="145" font-weight="800" fill="#fffaf4">ورد</text></svg>
