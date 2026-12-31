@@ -1,4 +1,4 @@
--- Shāhöud öğlu production schema
+-- ورد production schema
 -- Run once in Supabase SQL Editor. Create the first Auth user, then add its UUID
 -- to public.app_admins as described in README.md.
 create extension if not exists pgcrypto;
@@ -46,7 +46,7 @@ create table if not exists public.orders (
 );
 create table if not exists public.site_settings (
  id integer primary key default 1 check(id=1),
- restaurant_name text not null default 'Shāhöud öğlu',
+ restaurant_name text not null default 'ورد',
  tagline_ar text not null default '', tagline_en text not null default '',
  whatsapp text not null default '', instagram text not null default '',
  facebook text not null default '', maps_url text not null default '',
