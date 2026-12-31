@@ -664,3 +664,14 @@ button:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,
 .admin aside .brand-logo,.sitefooter .brand-logo{filter:brightness(0) invert(1)}
 .sitehead .brand-logo{width:44px;height:44px}
 @media(max-width:560px){.sitehead .brand-logo{width:36px;height:36px}}
+
+/* Ward logo lockup — use the supplied floral Arabic mark as the complete brand */
+.brand-logo{width:76px;height:54px;object-fit:contain}
+.sitehead .brand-logo{width:86px;height:58px}
+.sitehead .brand span,.admin aside .brand b,.sitefooter .brand b{display:none}
+.admin aside .brand-logo,.sitefooter .brand-logo{filter:none;width:88px;height:62px}
+.loginbox>.brand-logo{width:150px;height:104px;margin:0 auto 12px}
+@media(max-width:600px){
+ .sitehead .brand-logo{width:72px;height:49px}
+ .admin aside .brand-logo{width:68px;height:48px}
+}
