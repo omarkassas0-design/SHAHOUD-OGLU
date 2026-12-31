@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 330" role="img" aria-labelledby="title">
+<title id="title">ورد Ward</title>
+<g fill="none" stroke="#294635" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M210 155 C207 132 207 113 211 91"/>
+  <path d="M208 130 C178 125 162 108 158 85 C184 86 202 99 208 130Z" fill="#294635" stroke="none"/>
+  <path d="M212 115 C238 109 255 91 259 67 C235 70 217 87 212 115Z" fill="#294635" stroke="none"/>
+  <path d="M210 91 C190 82 184 65 193 50 C204 34 222 34 232 50 C242 67 229 84 210 91Z"/>
+  <path d="M197 61 C204 50 219 49 226 60 C231 68 225 78 214 81 C201 79 194 71 197 61Z"/>
+  <path d="M209 155 C196 170 184 178 168 182"/>
+  <path d="M211 155 C225 170 239 177 255 180"/>
+</g>
+<text x="210" y="286" text-anchor="middle" direction="rtl" unicode-bidi="plaintext" font-family="Cairo, 'Noto Naskh Arabic', Arial, sans-serif" font-size="124" font-weight="800" fill="#294635">ورد</text>
+</svg>
